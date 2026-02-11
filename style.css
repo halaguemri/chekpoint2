@@ -1,0 +1,46 @@
+/* Hero Section */
+.hero {
+  background-image: url('https://images.unsplash.com/photo-1580910051078-5186c7f3b9eb?auto=format&fit=crop&w=1350&q=80');
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+.hero-overlay {
+  position: absolute;
+  top:0; left:0; right:0; bottom:0;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+}
+
+/* Product Card Styling */
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Footer Styling */
+footer a {
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 576px) {
+  .hero {
+    height: 300px;
+  }
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+}
